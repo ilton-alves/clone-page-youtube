@@ -1,0 +1,450 @@
+@import url(/reset.css);
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 32px 0 16px;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 24px;
+    background: var(--bg-icon);
+    background-color: var(--bg-arrow-color);
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+
+.avatar {
+    height: 30px;
+    border-radius: 50%;
+}
+
+.youtubelogo {
+    height: 20px;
+}
+
+.left {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.left a {
+    padding-top: 2px;
+}
+
+.right {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+}
+
+#search-input {
+    width: 30vw;
+    height: 33px;
+    border: 0.5px solid lightgray;
+    padding-left: 16px;
+    font-size: 16px;
+    color:rgb(205, 205, 205);
+    border-radius: 50px 0 0 50px;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.search-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 35px;
+    border: 0.5px solid lightgray;
+    border-radius: 0 50px 50px 0;
+    background-color: #F8F8F8;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.search-button img {
+    display: flex;
+    align-items: center;
+    height: 24px;
+    width: 24px;
+    object-fit: contain;
+}
+
+.hidden {
+    color: #898989;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+
+/* css aplicado para camada de video */
+
+.video-preview {
+    display: block;
+}
+
+.video-play iframe {
+    border-radius: 10px;
+    width: 65vw;
+    height: 75vh;
+    margin-bottom: 8px;
+}
+
+.video-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.video-title {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.buttons-bar {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px
+}
+
+.channel-subscribe-avatar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;;
+    border-radius: 50%;
+}
+
+.channel-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 8px;
+}
+
+#channel-name {
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 8px;
+}
+
+#subscribers {
+    font-weight: 300;
+    margin-top: -4px;
+}
+
+.text-subscribe {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.channel-subscribe {
+    display: flex;
+    align-items: center;
+}
+
+.channel-subscribe-button {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 0 16px;
+    height: 36px;
+    border-radius: 50px;
+    border: none;
+    margin-left: 24px;
+    cursor: pointer;
+}
+
+.channel-subscribe-button .subscribe-bell {
+    display: flex;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+}
+
+.channel-subscribe-button .subscribe-arrow {
+    display: flex;
+    justify-content: center;
+    width: 18px;
+    height: 16px;
+}
+
+/* CSS aplicados para botão */
+
+.actions {
+    display: flex;
+    align-items: center;
+}
+
+.text-actions-button {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.like-button {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 12px;
+    height: 36px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+}
+
+.like-icon {
+    margin-right: 16px;
+    width: 20px;
+    height: auto;
+}
+
+.dislike-icon {
+    width: 20px;
+    height: auto;
+    margin-right: 6px;
+    margin-left: 6px;
+}
+
+.separator {
+    height: 22px;
+    width: 1.2px;
+    margin-top: 8px;
+    margin-right: 8px;
+    background-color: #b6b6b6;
+}
+
+.like-text {
+    margin-right: 16px;
+    margin-left: -8px;
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.share-button {
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    height: 36px;
+    border-radius: 50px;
+    border: none;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+.share-icon {
+    margin-right: 8px;
+    margin-top: 4px;
+    width: 20px;
+    height: auto;
+}
+
+
+.download-button {
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    height: 36px;
+    border-radius: 50px;
+    border: none;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+.download-icon {
+    margin-top: 4px;
+    margin-right: 4px;
+    width: 26px;
+    height: auto;
+}
+
+.clip-button {
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    height: 36px;
+    border-radius: 50px;
+    border: none;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+.clip-icon {
+    margin-right: 8px;
+    width: 20px;
+    height: auto;
+}
+
+.dots-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 50px;
+    margin-left: 8px;
+    cursor: pointer;
+    width: 36px;
+    height: 36px;
+}
+
+.dots-icon {
+    width: 20px;
+}
+
+.description {
+    display: block;
+    background-color: #f2f2f2;
+    padding: 4px 0 4px 12px;
+    margin-top: 8px;
+    border-radius: 12px;
+    line-height: 0.5;
+}
+
+#mais {
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.description p {
+    font-size: 14px;
+}
+
+.hashtag {
+    font-size: 14px;
+    font-weight: 500;
+    color: #085ED4;
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+.description a {
+    color: #085ED4;
+    text-decoration: none;
+}
+
+.comments {
+    display: block;
+}
+
+.comments-info {
+    display: flex;
+    align-items: center;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    gap: 16px;
+}
+
+.comment-text-count {
+    font-size: 20px;
+    font-weight: 600;
+    padding-top: 16px;
+}
+
+.comment-order {
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    gap: 8px;
+    padding: 0 12px;
+    height: 36px;
+    border-radius: 50px;
+    border: none;
+    margin-left: 8px;
+    cursor: pointer;
+    background-color: transparent;
+}
+
+.comment-order-text {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.comments-placeholder {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.input-comment {
+    display: block;
+    align-items: space-around;
+}
+
+.input-comment .comment-text {
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    color: #898989;
+}
+
+.input-comment .line {
+    border-bottom: 0.5px solid #898989;
+    display: block;
+    width: 60vw;
+    margin-top: 10px;
+}
+.channel-subscribe-avatar img{
+    border-radius: 40%;
+    object-fit: cover;
+}
+.avatar-section img{
+    object-fit: cover;
+    border-radius: 50%;
+}
+.button-mic{
+    width: 40px; 
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background-color: #f2f2f2;
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 20px 20px;
+    background-image: url("../images/mic.png");
+    transition: background-color 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: flex-start;
+}
+
+.button-creater{
+    background-color: #f2f2f2;
+    color: #0f0f0f;
+    border: 1px solid transparent;
+    border-radius: 9999px;
+    padding: 8px 16px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500px;
+    cursor: pointer;
+
+}
+.button-creater:hover{
+    background-color: #e5e5e5;
+}
+
